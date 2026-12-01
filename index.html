@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theodoro da Rosa · Media Kit</title>
+<meta name="description" content="Media kit do @theodacoda: IA, Claude Code e automação. Alcance, público, cases e parcerias.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="preload" href="fonts/AspektaVF.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Aspekta";src:url(fonts/AspektaVF.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* =========================================================
+   IDENTIDADE CODA (DESIGN.md, padrão SOIA 26/11/2026)
+   Claro é o padrão; escuro é opção (botão no menu, chave coda-tema)
+   ========================================================= */
+:root{
+  --bg:#09090B;          /* paper (escuro) */
+  --bg-2:#16161A;        /* paper-2 · painéis */
+  --line:#26272D;        /* paper-3 · bordas */
+  --text:#FFFFFF;        /* ink */
+  --muted:#9A9FAB;       /* cinza de leitura */
+  --accent:#72A3FE;      /* marca no escuro · texto de destaque */
+  --brand-fixo:#1552FE;  /* azul cobalto · botão e superfícies */
+  --accent-ink:#FFFFFF;
+  --font-display:"Aspekta", "DM Sans", system-ui, sans-serif;
+  --font-body:"DM Sans", system-ui, sans-serif;
+  --font-mono:"JetBrains Mono", ui-monospace, monospace;
+  --radius:20px;
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#FFFFFF; --bg-2:#F4F5F7; --line:#E4E6EB; --text:#11141D; --muted:#5B6170;
+  --accent:#1552FE; color-scheme:light;
+}
+::selection{background:color-mix(in srgb,var(--accent) 25%,transparent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+input,textarea{caret-color:var(--accent)}
+/* ========================================================= */
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:110px 0;border-top:1px solid var(--line)}
+.eyebrow{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.seclabel{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--text)}
+.seclabel::before{content:"";width:10px;height:10px;background:var(--accent);box-shadow:4px 4px 0 color-mix(in srgb,var(--accent) 35%,transparent)}
+.eyebrow b{color:var(--accent);font-weight:500}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;margin:0;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,48px);font-weight:500;margin-top:14px}
+.sub{color:var(--muted);max-width:52ch;margin:16px 0 0;font-size:17px}
+.sub strong{color:var(--text)}
+.acc{color:var(--accent)}
+.src{font-family:var(--font-mono);font-size:12px;color:#6c6c74;margin-top:22px;letter-spacing:.04em}
+body.pt .en, body.en .pt{display:none !important}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:20;transition:transform .3s var(--ease-out);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:12px}
+.brand{font-weight:500;letter-spacing:-.01em}
+.nav-r{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;font-family:var(--font-mono);font-size:12px;padding:7px 12px;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+@property --beam{syntax:"<angle>";inherits:false;initial-value:0deg}
+.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:10px;background:var(--brand-fixo);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;transition:transform .3s var(--ease-out)}
+.btn::before{content:"";position:absolute;inset:-2px;border-radius:inherit;z-index:-1;background:conic-gradient(from var(--beam),transparent 0 70%,#B9D0FF 85%,transparent 100%);animation:beam 3.2s linear infinite}
+.btn:hover{transform:translateY(-1px)}
+@keyframes beam{to{--beam:360deg}}
+.btn.sm{padding:9px 16px;font-size:14px}
+.theme{all:unset;cursor:pointer;width:34px;height:34px;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center;font-size:15px;color:var(--text)}
+
+/* HERO */
+.hero{border-top:0;padding:70px 0 100px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5vw,60px);font-weight:500}
+.handle{font-family:var(--font-mono);color:var(--accent);margin:16px 0 0}
+.hero p.bio{color:var(--muted);font-size:19px;max-width:48ch;margin:22px 0 0}
+.quote{font-size:22px;font-weight:600;margin:22px 0 32px;border-left:3px solid var(--accent);padding-left:16px}
+.hero-photo{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.08);transition:transform .4s var(--ease-out)}
+.hero-photo.in img{transform:scale(1)}
+.hero-photo .tag{position:absolute;left:16px;bottom:16px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);font-family:var(--font-mono);font-size:12px;padding:7px 12px;border-radius:999px;letter-spacing:.06em}
+.hero-word{display:inline-block;opacity:0;transform:translateY(40px);animation:rise .4s var(--ease-out) forwards}
+.hero-word:nth-child(2){animation-delay:.12s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* EFEITOS DO PACK: campo de pontos + faixa que rola */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+#dots{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at 30% 40%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at 30% 40%,#000 30%,transparent 75%)}
+.band{border-block:1px solid var(--line);overflow:hidden;padding:18px 0}
+.band-track{display:flex;gap:48px;width:max-content;animation:band 32s linear infinite}
+.band span{font-family:var(--font-mono);font-size:14px;letter-spacing:.06em;color:var(--muted);white-space:nowrap;display:inline-flex;align-items:center;gap:48px}
+.band span::after{content:"";width:6px;height:6px;background:var(--accent)}
+@keyframes band{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.band-track{animation:none}}
+
+/* KPIS */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:48px}
+.kpi{padding:34px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpi:nth-child(3n){border-right:0}
+.kpi:nth-last-child(-n+3){border-bottom:0}
+.kpi b{display:block;font-family:var(--font-display);font-size:clamp(40px,5vw,62px);font-weight:500;letter-spacing:-.03em;line-height:1}
+.kpi>span{display:block;font-family:var(--font-mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+.kpi.hl b{color:var(--accent)}
+
+/* PRINTS */
+.prints{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.prints figure{margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#0f0f12;aspect-ratio:880/400;display:flex;align-items:center;justify-content:center;transition:transform .3s ease,border-color .3s ease}
+.prints figure:hover{transform:translateY(-3px);border-color:var(--accent)}
+.prints img{width:100%;height:100%;object-fit:contain}
+.proof{margin:22px 0 0}
+@media (max-width:900px){.prints{grid-template-columns:1fr}}
+
+/* AUDIENCE */
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:48px;align-items:start}
+.aud p{color:var(--muted);margin:0 0 18px;font-size:18px}
+.aud p strong{color:var(--text)}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:color-mix(in srgb,var(--text) 3.5%,transparent);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card .eyebrow{font-size:11.5px}
+.big{font-family:var(--font-display);font-weight:500;font-size:54px;letter-spacing:-.03em;color:var(--accent);line-height:1;margin-top:12px}
+.card small{display:block;color:var(--muted);margin-top:8px;font-size:15px}
+.rows{margin-top:14px}
+#aud-countries,#aud-cities,#aud-age{grid-column:1/-1}
+#aud-countries .row,#aud-cities .row{grid-template-columns:140px 1fr 56px}
+.row{display:grid;grid-template-columns:110px 1fr 52px;gap:12px;align-items:center;font-size:14px;padding:6px 0}
+.row .t{height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+.row .t i{display:block;height:100%;width:0;background:var(--accent);border-radius:9px;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.row em{font-style:normal;font-family:var(--font-mono);font-size:12.5px;text-align:right;color:var(--muted)}
+
+/* STAGE */
+.stage{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:48px}
+.stage figure{margin:0;border-radius:var(--radius);overflow:hidden;position:relative}
+.stage figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.stage figure:hover img{transform:scale(1.04)}
+.stage .tall{grid-row:span 2;aspect-ratio:4/5}
+.stage .wide{aspect-ratio:16/10}
+.stage figcaption{position:absolute;left:14px;bottom:14px;font-family:var(--font-mono);font-size:12px;background:rgba(0,0,0,.6);padding:6px 11px;border-radius:999px}
+
+/* REELS */
+.reels{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:48px}
+.reel{text-decoration:none}
+.reel .fr{border-radius:14px;border:1px solid var(--line);overflow:hidden;aspect-ratio:9/16;background:var(--bg-2);position:relative}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.reel:hover img{transform:scale(1.05)}
+.reel b{display:block;font-family:var(--font-display);font-weight:500;font-size:30px;letter-spacing:-.03em;margin-top:12px;line-height:1}
+.reel>span{display:block;font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-top:6px}
+.pill{position:absolute;top:10px;left:10px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
+
+/* TRIAL */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.how .card i{font-style:normal;font-family:var(--font-display);font-weight:500;font-size:40px;color:var(--accent);line-height:1}
+.how .card p{margin:12px 0 0;color:var(--muted)}
+.how .card p strong{color:var(--text)}
+.top5{margin-top:18px}
+.top5 .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.top5 .big4{font-family:var(--font-display);font-weight:500;font-size:clamp(60px,8vw,100px);letter-spacing:-.04em;color:var(--accent);line-height:.9}
+.t5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}
+.t5 .fr{border-radius:12px;overflow:hidden;aspect-ratio:9/16;outline:2px solid transparent;outline-offset:-2px}
+.t5 .on .fr{outline-color:var(--accent)}
+.t5 .off img{filter:grayscale(1);opacity:.45}
+.t5 img{width:100%;height:100%;object-fit:cover}
+.t5 b{display:block;font-family:var(--font-display);font-weight:500;font-size:26px;margin-top:10px;letter-spacing:-.02em}
+.t5 .on>span,.t5 .off>span{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.t5 .on>span{color:var(--accent)}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.case.hl{border-color:var(--accent);box-shadow:none}
+.case-top{display:flex;gap:14px;align-items:center}
+.case-top img{width:56px;height:100px;object-fit:cover;border-radius:9px}
+.case h3{font-size:20px;margin-top:6px;letter-spacing:-.01em}
+.bar{margin-top:16px}
+.bl{display:flex;justify-content:space-between;align-items:baseline}
+.bl>span{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.bl b{font-family:var(--font-display);font-weight:500;font-size:30px;letter-spacing:-.03em}
+.track{height:8px;background:var(--line);border-radius:9px;margin-top:6px;overflow:hidden}
+.track i{display:block;height:100%;width:0;border-radius:9px;transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.track .f{background:var(--muted)}.track .t{background:var(--accent)}
+.verd{color:var(--muted);font-size:15px;margin:14px 0 0}
+.verd strong{color:var(--accent)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:18px}
+.strip div{padding:22px 24px;border-right:1px solid var(--line)}
+.strip div:last-child{border-right:0}
+.strip b{display:block;font-family:var(--font-display);font-weight:500;font-size:34px;letter-spacing:-.03em;line-height:1}
+.strip b em{font-style:normal;color:var(--muted);font-size:.6em}
+.strip div>span{display:block;color:var(--muted);font-size:14px;margin-top:8px}
+
+/* FORMATS */
+.fmt{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.fmt .card{min-height:220px;transition:transform .25s ease,border-color .25s ease}
+.fmt .card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.fmt .k{font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+.fmt h3{font-size:22px;margin-top:14px;letter-spacing:-.01em}
+.fmt p{color:var(--muted);font-size:15.5px;margin:10px 0 0}
+.std{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:26px;color:var(--muted)}
+.std>span::before{content:"✓ ";color:var(--accent);font-weight:800}
+
+/* RATE CARD */
+.ratecard{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:24px}
+.ratecard.extras{margin-top:12px}
+.rate{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 26px;border-bottom:1px solid var(--line);background:var(--bg-2);transition:background .25s ease}
+.rate:last-child{border-bottom:0}
+.rate:hover{background:color-mix(in srgb,var(--accent) 8%,var(--bg-2))}
+.rate>span{font-size:18px}
+.rate b{font-family:var(--font-display);font-weight:500;font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;white-space:nowrap}
+.rate:first-child b{color:var(--accent)}
+.rate.tbd b{color:var(--muted)}
+.rate.x{background:var(--bg);padding:16px 26px}
+.rate.x>span{font-size:16px;color:var(--muted)}
+.rate.x b{font-family:var(--font-mono);font-weight:500;font-size:16px;color:var(--text)}
+.note{color:var(--muted);font-size:14px;margin-top:16px;max-width:70ch}
+
+/* AUTORIDADE */
+.worked{margin-top:22px;color:var(--muted);font-size:16px}
+.worked b{color:var(--text);font-weight:600}
+.auth{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:14px;margin-top:40px}
+.auth figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;height:440px;border:1px solid var(--line)}
+.auth img{width:100%;height:100%;object-fit:cover;transition:transform .4s var(--ease-out)}
+.auth figure:hover img{transform:scale(1.03)}
+.auth figcaption{position:absolute;left:12px;bottom:12px;font-family:var(--font-mono);font-size:12px;background:rgba(0,0,0,.6);color:#fff;padding:6px 11px;border-radius:999px}
+@media (max-width:900px){.auth{grid-template-columns:1fr 1fr}.auth figure{height:300px}.auth figure:nth-child(2){grid-column:span 2;order:-1;height:260px}}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about-photo{margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.pillars{display:grid;grid-template-columns:1fr;gap:12px;margin-top:30px}
+.pillars .k{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.pillars p{margin:8px 0 0;color:var(--muted)}
+@media (max-width:900px){.about{grid-template-columns:1fr}.about-photo{max-height:60vh}}
+
+/* CTA */
+.cta{text-align:center;padding:140px 0}
+.cta h2{font-size:clamp(38px,5vw,60px)}
+.cta .btn{margin-top:36px}
+.cta .ways{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-family:var(--font-mono);font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:26px 0;font-family:var(--font-mono);font-size:12px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* MOTION: entrada ao rolar */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .4s var(--ease-out),transform .4s var(--ease-out)}
+.rv.in{opacity:1;transform:none}
+.st>*{opacity:0;transform:translateY(14px);transition:opacity .4s var(--ease-out),transform .4s var(--ease-out)}
+.st.in>*{opacity:1;transform:none}
+.st.in>*:nth-child(2){transition-delay:.05s}.st.in>*:nth-child(3){transition-delay:.1s}
+.st.in>*:nth-child(4){transition-delay:.15s}.st.in>*:nth-child(5){transition-delay:.2s}.st.in>*:nth-child(6){transition-delay:.25s}
+@media (prefers-reduced-motion:reduce){
+  .btn::before{animation:none;opacity:0}
+  .rv,.st>*,.hero-word{opacity:1 !important;transform:none !important;animation:none !important;transition:none !important}
+  .hero-photo img{transform:none;transition:none}
+}
+
+/* MOBILE */
+@media (max-width:900px){
+  section{padding:80px 0}
+  .hero .wrap,.aud,.stage{grid-template-columns:1fr}
+  .hero-photo{order:-1;aspect-ratio:4/5;max-height:70vh}
+  .kpis{grid-template-columns:1fr 1fr}
+  .kpi:nth-child(3n){border-right:1px solid var(--line)}
+  .kpi:nth-child(2n){border-right:0}
+  .kpi:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .kpi:nth-last-child(-n+2){border-bottom:0}
+  .reels{grid-template-columns:repeat(3,1fr)}
+  .how,.cases{grid-template-columns:1fr}
+  .t5{grid-template-columns:repeat(5,1fr);gap:6px}
+  .t5 b{font-size:16px}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip div:nth-child(2){border-right:0}
+  .strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .fmt{grid-template-columns:1fr 1fr}
+  .stage .tall{grid-row:auto}
+  .nav-r .btn{display:none}
+}
+@media (max-width:520px){
+  .fmt,.cards2{grid-template-columns:1fr}
+  .reels{grid-template-columns:1fr 1fr}
+  .kpi{padding:24px 18px}
+  .kpi b{font-size:34px}
+}
+</style>
+</head>
+<body class="pt">
+
+<nav><div class="wrap">
+  <div class="brand">@theodacoda</div>
+  <div class="nav-r">
+    <button class="theme" id="theme" aria-label="Trocar tema">◐</button>
+    <div class="lang" role="group" aria-label="Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+    <a class="btn sm" href="#valores"><span class="pt">Fechar parceria</span><span class="en">Partner with me</span></a>
+  </div>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero"><canvas id="dots" aria-hidden="true"></canvas><div class="wrap">
+  <div>
+    <div class="eyebrow">Media Kit · 2026 · <b><span class="pt">Criador de IA</span><span class="en">AI creator</span></b></div>
+    <h1 style="margin-top:18px"><span class="hero-word">Theodoro</span><br><span class="hero-word acc">da Rosa</span></h1>
+    <div class="handle">@theodacoda</div>
+    <p class="bio"><span class="pt">IA, Claude Code e automação para quem cria, programa e empreende. Mostro as ferramentas na prática, com roteiro, câmera e edição profissionais.</span><span class="en">AI, Claude Code and automation for creators, builders and founders. I show the tools in practice, with professional script, camera and editing.</span></p>
+    <p class="quote"><span class="pt">"Se não para o scroll, não vai pro ar."</span><span class="en">"If it doesn't stop the scroll, it doesn't go live."</span></p>
+    <a class="btn" href="#valores"><span class="pt">Fechar parceria</span><span class="en">Start a partnership</span> →</a>
+  </div>
+  <div class="hero-photo rv"><img src="img/palco-sorrindo.jpg" style="object-position:55% 25%" alt="Theodoro da Rosa palestrando"><div class="tag"><span class="pt">No palco · Arena de Crescimento</span><span class="en">On stage · Arena de Crescimento</span></div></div>
+</div></header>
+
+<div class="band" aria-hidden="true"><div class="band-track">
+  <span>Claude Code</span><span>Agentes de IA</span><span>Automação</span><span>MCP</span><span>APIs</span><span>NotebookLM</span><span>Grok</span><span>Vibe coding</span><span>Trial Reels</span>
+  <span>Claude Code</span><span>Agentes de IA</span><span>Automação</span><span>MCP</span><span>APIs</span><span>NotebookLM</span><span>Grok</span><span>Vibe coding</span><span>Trial Reels</span>
+</div></div>
+
+<!-- 01 PERFORMANCE -->
+<section id="numeros"><div class="wrap">
+  <div class="seclabel rv"><span class="pt">Desempenho · últimos 90 dias</span><span class="en">Performance · last 90 days</span></div>
+  <h2 class="rv"><span class="pt">Os <span class="acc">números.</span></span><span class="en">The <span class="acc">numbers.</span></span></h2>
+  <div class="kpis st">
+    <div class="kpi"><b data-n="2031592" data-f="M">2,0 mi</b><span class="pt">Views</span><span class="en">Views</span></div>
+    <div class="kpi"><b data-n="655111" data-f="K">655 mil</b><span class="pt">Maior Reel</span><span class="en">Best single Reel</span></div>
+    <div class="kpi"><b data-n="19289" data-f="int">19.289</b><span class="pt">Seguidores</span><span class="en">Followers</span></div>
+    <div class="kpi hl"><b data-n="88.7" data-f="pct">88,7%</b><span class="pt">Views de não seguidores</span><span class="en">Views from non-followers</span></div>
+    <div class="kpi"><b data-n="774895" data-f="K">775 mil</b><span class="pt">Contas alcançadas</span><span class="en">Accounts reached</span></div>
+    <div class="kpi"><b data-n="243433" data-f="K">243 mil</b><span class="pt">Interações</span><span class="en">Interactions</span></div>
+  </div>
+  <div class="seclabel rv" style="margin-top:56px"><span class="pt">Direto do Instagram · 90 dias</span><span class="en">Straight from Instagram · 90 days</span></div>
+  <div class="prints st">
+    <figure><img src="img/ig-views.jpg" alt="Print do Instagram: visualizações" loading="lazy"></figure>
+    <figure><img src="img/ig-interacoes.jpg" alt="Print do Instagram: interações" loading="lazy"></figure>
+    <figure><img src="img/ig-perfil.jpg" alt="Print do Instagram: perfil e seguidores" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<!-- 02 PÚBLICO -->
+<section id="publico"><div class="wrap">
+  <div class="seclabel rv"><span class="pt">Público</span><span class="en">Audience</span></div>
+  <h2 class="rv"><span class="pt">Quem constrói <span class="acc">com IA.</span></span><span class="en">People who build <span class="acc">with AI.</span></span></h2>
+  <div class="aud">
+    <div class="rv">
+      <p><span class="pt"><strong>Principalmente Brasil.</strong> Devs, donos de agência e empreendedores que já usam IA no dia a dia: Claude Code, agentes e automação.</span><span class="en"><strong>Primarily Brazil.</strong> Developers, agency owners and founders who already use AI every day: Claude Code, agents and automation.</span></p>
+      <p><span class="pt"><strong>Gente que age.</strong> Os vídeos terminam com uma palavra para comentar e a pessoa recebe o material no direct: <strong>57 mil comentários</strong> em 424 Reels. <strong>88,7% das views vêm de quem ainda não me segue</strong>: a sua marca chega em público novo.</span><span class="en"><strong>People who act.</strong> Videos end with a keyword to comment, and viewers get the material in their DMs: <strong>57K comments</strong> across 424 Reels. <strong>88.7% of views come from non-followers</strong>: your brand reaches new people.</span></p>
+    </div>
+    <div class="cards2 st">
+      <div class="card"><div class="eyebrow"><span class="pt">Gênero e idade</span><span class="en">Gender &amp; age</span></div><div class="big">82%</div><small><span class="pt">homens de 25 a 44 anos</span><span class="en">men aged 25–44</span></small></div>
+      <div class="card"><div class="eyebrow"><span class="pt">País</span><span class="en">Country</span></div><div class="big">91%</div><small><span class="pt">no Brasil</span><span class="en">in Brazil</span></small></div>
+      <!-- Blocos abaixo aparecem sozinhos quando AUDIENCE (no script) tiver dados -->
+      <div class="card" id="aud-age" hidden><div class="eyebrow"><span class="pt">Idade</span><span class="en">Age</span></div><div class="rows"></div></div>
+      <div class="card" id="aud-countries" hidden><div class="eyebrow"><span class="pt">Principais países</span><span class="en">Top countries</span></div><div class="rows"></div></div>
+      <div class="card" id="aud-cities" hidden><div class="eyebrow"><span class="pt">Principais cidades</span><span class="en">Top cities</span></div><div class="rows"></div></div>
+    </div>
+  </div>
+  <div class="intent">
+    <div class="seclabel rv" style="margin-top:56px"><span class="pt">Interesse real pelo que eu falo</span><span class="en">Real interest in what I say</span></div>
+    <div class="kpis st" style="margin-top:18px">
+      <div class="kpi hl"><b data-n="56879" data-f="K">57 mil</b><span class="pt">comentários somados</span><span class="en">total comments</span></div>
+      <div class="kpi"><b data-n="10840" data-f="int">10.840</b><span class="pt">comentários num único Reel</span><span class="en">comments on a single Reel</span></div>
+      <div class="kpi"><b data-n="12.6" data-f="pct">12,6%</b><span class="pt">engajamento sobre o alcance</span><span class="en">engagement on reach</span></div>
+      <div class="kpi"><b data-n="78740" data-f="K">79 mil</b><span class="pt">salvamentos</span><span class="en">saves</span></div>
+      <div class="kpi"><b data-n="70618" data-f="K">71 mil</b><span class="pt">compartilhamentos</span><span class="en">shares</span></div>
+      <div class="kpi"><b data-n="122398" data-f="K">122 mil</b><span class="pt">curtidas</span><span class="en">likes</span></div>
+    </div>
+    <p class="sub rv"><span class="pt">Quando eu peço "comenta SETUP" para receber o material, <strong>10.840 pessoas comentaram</strong> em um só vídeo. É gente pedindo para testar a ferramenta.</span><span class="en">When I asked people to "comment SETUP" to get the material, <strong>10,840 people commented</strong> on a single video. That's people asking to try the tool.</span></p>
+  </div>
+</div></section>
+
+<!-- 04 CASES -->
+<section id="cases"><div class="wrap">
+  <div class="seclabel rv">Cases</div>
+  <h2 class="rv"><span class="pt">Os que <span class="acc">explodiram.</span></span><span class="en">The ones that <span class="acc">blew up.</span></span></h2>
+  <p class="sub rv"><span class="pt"><strong>8 Reels acima de 100 mil views</strong> desde maio. <strong>3,3 mi</strong> de views em Reels no total.</span><span class="en"><strong>8 Reels above 100K views</strong> since May. <strong>3.3M</strong> Reel views in total.</span></p>
+  <div class="reels st">
+    <a class="reel" href="https://www.instagram.com/reel/DZvfWYFSCAB/" target="_blank" rel="noopener"><div class="fr"><img src="img/DZvfWYFSCAB.jpg" alt="" loading="lazy"></div><b class="acc"><span class="pt">655 mil</span><span class="en">655K</span></b><span class="pt">views</span><span class="en">views</span></a>
+    <a class="reel" href="https://www.instagram.com/reel/DYqA8TKxi-H/" target="_blank" rel="noopener"><div class="fr"><img src="img/DYqA8TKxi-H.jpg" alt="" loading="lazy"></div><b><span class="pt">249 mil</span><span class="en">249K</span></b><span class="pt">views</span><span class="en">views</span></a>
+    <a class="reel" href="https://www.instagram.com/reel/DZs5QKzSLkk/" target="_blank" rel="noopener"><div class="fr"><img src="img/DZs5QKzSLkk.jpg" alt="" loading="lazy"></div><b><span class="pt">172 mil</span><span class="en">172K</span></b><span class="pt">views</span><span class="en">views</span></a>
+    <a class="reel" href="https://www.instagram.com/reel/DdruCNoAS0b/" target="_blank" rel="noopener"><div class="fr"><img src="img/DdruCNoAS0b.jpg" alt="" loading="lazy"></div><b><span class="pt">161 mil</span><span class="en">161K</span></b><span class="pt">views</span><span class="en">views</span></a>
+    <a class="reel" href="https://www.instagram.com/reel/DeHQ1yVI9GE/" target="_blank" rel="noopener"><div class="fr"><img src="img/DeHQ1yVI9GE.jpg" alt="" loading="lazy"><div class="pill">Trial</div></div><b><span class="pt">133 mil</span><span class="en">133K</span></b><span class="pt">views</span><span class="en">views</span></a>
+    <a class="reel" href="https://www.instagram.com/reel/DaxyicqBzjz/" target="_blank" rel="noopener"><div class="fr"><img src="img/DaxyicqBzjz.jpg" alt="" loading="lazy"></div><b><span class="pt">126 mil</span><span class="en">126K</span></b><span class="pt">views</span><span class="en">views</span></a>
+  </div>
+</div></section>
+
+<!-- 05 TRIAL -->
+<section id="trial"><div class="wrap">
+  <div class="seclabel rv">Trial Reels</div>
+  <h2 class="rv"><span class="pt">Sua marca na frente de <span class="acc">gente nova</span>, todo dia.</span><span class="en">Your brand in front of <span class="acc">new people</span>, every day.</span></h2>
+  <div class="how st">
+    <div class="card"><i>1</i><p><span class="pt"><strong>Trial Reels</strong> é o recurso do Instagram que mostra o vídeo <strong>primeiro para quem não me segue</strong>.</span><span class="en"><strong>Trial Reels</strong> is the Instagram feature that shows a video <strong>first to people who don't follow me</strong>.</span></p></div>
+    <div class="card"><i>2</i><p><span class="pt">Publico <strong>várias versões</strong> do mesmo vídeo, com aberturas diferentes, e vejo qual prende mais.</span><span class="en">I publish <strong>several versions</strong> of the same video, each with a different opening, and see which holds attention best.</span></p></div>
+    <div class="card"><i>3</i><p><span class="pt"><strong>213 trial reels em 4 semanas</strong> renderam <strong>681 mil views</strong>.</span><span class="en"><strong>213 trial reels in 4 weeks</strong> pulled <strong>681K views</strong>.</span></p></div>
+  </div>
+
+  <div class="card top5 rv">
+    <div class="head">
+      <div><div class="eyebrow"><span class="pt">Top 5 Reels dos últimos 90 dias, direto do Instagram</span><span class="en">Top 5 Reels of the last 90 days, straight from Instagram</span></div></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><div class="big4"><span class="pt">4 de 5</span><span class="en">4 of 5</span></div><div style="max-width:20ch;color:var(--muted)"><span class="pt">foram trial reels.</span><span class="en">were trial reels.</span></div></div>
+    </div>
+    <div class="t5">
+      <div class="off"><div class="fr"><img src="img/DdruCNoAS0b.jpg" alt="" loading="lazy"></div><b><span class="pt">161 mil</span><span class="en">161K</span></b><span>Feed</span></div>
+      <div class="on"><div class="fr"><img src="img/DeHQ1yVI9GE.jpg" alt="" loading="lazy"></div><b><span class="pt">133 mil</span><span class="en">133K</span></b><span>Trial</span></div>
+      <div class="on"><div class="fr"><img src="img/Ddo5qzDDdew.jpg" alt="" loading="lazy"></div><b><span class="pt">44,2 mil</span><span class="en">44.2K</span></b><span>Trial</span></div>
+      <div class="on"><div class="fr"><img src="img/DdmAUWpkdvS.jpg" alt="" loading="lazy"></div><b><span class="pt">43,3 mil</span><span class="en">43.3K</span></b><span>Trial</span></div>
+      <div class="on"><div class="fr"><img src="img/DdheY0SDbaD.jpg" alt="" loading="lazy"></div><b><span class="pt">39,4 mil</span><span class="en">39.4K</span></b><span>Trial</span></div>
+    </div>
+  </div>
+
+  <h3 class="rv" style="font-size:clamp(28px,3.4vw,40px);margin-top:64px"><span class="pt">Um vídeo não morre <span class="acc">em 48 horas.</span></span><span class="en">A video doesn't die <span class="acc">in 48 hours.</span></span></h3>
+  <p class="sub rv" style="margin-top:12px"><span class="pt">Depois que um Reel estoura no feed, eu volto com ele em novas versões trial. Às vezes, o trial passa o próprio original.</span><span class="en">After a Reel blows up on the feed, I bring it back as new trial versions. Sometimes the trial beats the original.</span></p>
+  <div class="cases st">
+    <div class="card case">
+      <div class="case-top"><img src="img/DZvfWYFSCAB.jpg" alt=""><div><div class="eyebrow acc"><span class="pt">Não morreu</span><span class="en">Didn't die</span></div><h3><span class="pt">Documento da Anthropic</span><span class="en">The Anthropic document</span></h3></div></div>
+      <div class="bar"><div class="bl"><span>Feed</span><b><span class="pt">655 mil</span><span class="en">655K</span></b></div><div class="track"><i class="f" data-w="100"></i></div></div>
+      <div class="bar"><div class="bl"><span>Trial · <span class="pt">57 versões</span><span class="en">57 versions</span></span><b class="acc">+<span class="pt">358 mil</span><span class="en">358K</span></b></div><div class="track"><i class="t" data-w="55"></i></div></div>
+      <p class="verd"><span class="pt">No total, <strong>passou de 1 milhão de views</strong> somando feed e trial.</span><span class="en">In total, <strong>over 1 million views</strong> across feed and trial.</span></p>
+    </div>
+    <div class="card case">
+      <div class="case-top"><img src="img/DdruCNoAS0b.jpg" alt=""><div><div class="eyebrow acc"><span class="pt">Não morreu</span><span class="en">Didn't die</span></div><h3><span class="pt">1.400 APIs grátis</span><span class="en">1,400 free APIs</span></h3></div></div>
+      <div class="bar"><div class="bl"><span>Feed</span><b><span class="pt">144 mil</span><span class="en">144K</span></b></div><div class="track"><i class="f" data-w="100"></i></div></div>
+      <div class="bar"><div class="bl"><span>Trial · <span class="pt">27 versões</span><span class="en">27 versions</span></span><b class="acc">+<span class="pt">62 mil</span><span class="en">62K</span></b></div><div class="track"><i class="t" data-w="43"></i></div></div>
+      <p class="verd"><span class="pt">No total, <strong>206 mil views</strong> no mesmo vídeo, somando feed e trial.</span><span class="en">In total, <strong>206K views</strong> on the same video, across feed and trial.</span></p>
+    </div>
+    <div class="card case hl">
+      <div class="case-top"><img src="img/DeEeT8Xkvuz.jpg" alt=""><div><div class="eyebrow acc"><span class="pt">O trial passou o feed</span><span class="en">Trial beat the feed</span></div><h3><span class="pt">Claude faz o trabalho de 6</span><span class="en">Claude does the work of 6</span></h3></div></div>
+      <div class="bar"><div class="bl"><span>Feed</span><b><span class="pt">25 mil</span><span class="en">25K</span></b></div><div class="track"><i class="f" data-w="21"></i></div></div>
+      <div class="bar"><div class="bl"><span>Trial · <span class="pt">17 versões</span><span class="en">17 versions</span></span><b class="acc">+<span class="pt">145 mil</span><span class="en">145K</span></b></div><div class="track"><i class="t" data-w="100"></i></div></div>
+      <p class="verd"><span class="pt"><strong>O trial passou o feed.</strong> Uma única versão, publicada no dia seguinte, já passou de <strong>133 mil</strong> views.</span><span class="en"><strong>The trial beat the feed.</strong> A single version, posted the next day, has already passed <strong>133K</strong> views.</span></p>
+    </div>
+  </div>
+  <div class="strip st">
+    <div><b>213</b><span class="pt">trial reels em 4 semanas</span><span class="en">trial reels in 4 weeks</span></div>
+    <div><b><span class="pt">681 mil</span><span class="en">681K</span></b><span class="pt">views somadas</span><span class="en">combined views</span></div>
+    <div><b><span class="pt">31,9%</span><span class="en">31.9%</span> <em>× <span class="pt">52,9%</span><span class="en">52.9%</span></em></b><span class="pt">pulam no começo: trial × feed</span><span class="en">skip at the start: trial vs. feed</span></div>
+    <div><b><span class="pt">16,1s</span><span class="en">16.1s</span> <em>× <span class="pt">10,2s</span><span class="en">10.2s</span></em></b><span class="pt">tempo médio: trial × feed</span><span class="en">avg. watch time: trial vs. feed</span></div>
+  </div>
+</div></section>
+
+<!-- 06 FORMATOS -->
+<section id="formatos"><div class="wrap">
+  <div class="seclabel rv"><span class="pt">Parceria</span><span class="en">Partnership</span></div>
+  <h2 class="rv"><span class="pt">O que dá pra fazer <span class="acc">junto.</span></span><span class="en">What we can do <span class="acc">together.</span></span></h2>
+  <div class="fmt st">
+    <div class="card"><div class="k">01 · Reel</div><h3><span class="pt">Reel no @theodacoda</span><span class="en">Reel on @theodacoda</span></h3><p><span class="pt">Sua ferramenta mostrada na prática, com gancho escrito para os primeiros segundos.</span><span class="en">Your tool shown in action, with a hook written for the first seconds.</span></p></div>
+    <div class="card"><div class="k">02 · Trial</div><h3><span class="pt">Distribuição em trial reels</span><span class="en">Trial Reels distribution</span></h3><p><span class="pt">A mesma peça em várias versões, levada a quem ainda não me segue.</span><span class="en">The same piece in several versions, pushed to people who don't follow me yet.</span></p></div>
+    <div class="card"><div class="k">03 · Ads</div><h3><span class="pt">Uso em anúncios</span><span class="en">Paid usage</span></h3><p><span class="pt">O vídeo liberado para a sua marca usar em tráfego pago.</span><span class="en">The video licensed for your brand to run as paid ads.</span></p></div>
+    <div class="card"><div class="k">04 · <span class="pt">Aula</span><span class="en">Class</span></div><h3><span class="pt">Aula gravada</span><span class="en">Recorded class</span></h3><p><span class="pt">Tutorial completo para a sua plataforma ou comunidade.</span><span class="en">A full tutorial for your platform or community.</span></p></div>
+  </div>
+  <div class="std rv">
+    <span><span class="pt">Roteiro seu ou meu</span><span class="en">Your script or mine</span></span>
+    <span><span class="pt">Aprovação da marca antes de publicar</span><span class="en">Brand approval before publishing</span></span>
+  </div>
+  <h3 id="valores" class="rv" style="font-size:clamp(28px,3.4vw,40px);margin-top:72px;scroll-margin-top:90px"><span class="pt">Valores, <span class="acc">de cara.</span></span><span class="en">Rates, <span class="acc">upfront.</span></span></h3>
+  <div class="ratecard st">
+      <div class="rate"><span><span class="pt">Reel dedicado</span><span class="en">Dedicated Reel</span></span><b><span class="pt">R$ 4.000</span><span class="en">$750</span></b></div>
+      <div class="rate"><span><span class="pt">Reel + Stories (3 telas)</span><span class="en">Reel + Stories set (3 frames)</span></span><b><span class="pt">R$ 5.050</span><span class="en">$950</span></b></div>
+      <div class="rate"><span><span class="pt">Reel + 5 trial reels</span><span class="en">Reel + 5 Trial Reels</span></span><b><span class="pt">R$ 5.350</span><span class="en">$1,000</span></b></div>
+      <div class="rate"><span><span class="pt">Reel + 10 trial reels</span><span class="en">Reel + 10 Trial Reels</span></span><b><span class="pt">R$ 6.650</span><span class="en">$1,250</span></b></div>
+      <div class="rate"><span><span class="pt">Reel + 15 trial reels</span><span class="en">Reel + 15 Trial Reels</span></span><b><span class="pt">R$ 8.000</span><span class="en">$1,500</span></b></div>
+      <div class="rate"><span><span class="pt">Vídeo dedicado no YouTube</span><span class="en">Dedicated YouTube video</span></span><b><span class="pt">R$ 5.350</span><span class="en">$1,000</span></b></div>
+      <div class="rate tbd"><span><span class="pt">Combo: Reel + trial reels + YouTube</span><span class="en">Combo: Reel + Trial Reels + YouTube</span></span><b><span class="pt">Sob consulta</span><span class="en">On request</span></b></div>
+  </div>
+  <div class="ratecard extras st">
+      <div class="rate x"><span><span class="pt">Entrega em menos de 48h</span><span class="en">Rush delivery (under 48h)</span></span><b><span class="pt">+ R$ 1.050</span><span class="en">+ $200</span></b></div>
+      <div class="rate x"><span><span class="pt">Link na bio (7 dias)</span><span class="en">Link in bio (7 days)</span></span><b><span class="pt">+ R$ 800</span><span class="en">+ $150</span></b></div>
+      <div class="rate x"><span><span class="pt">Uso em anúncios (a cada 30 dias)</span><span class="en">Paid usage / whitelisting (per 30 days)</span></span><b><span class="pt">+ 50%</span><span class="en">+ 50%</span></b></div>
+  </div>
+  <p class="note rv"><span class="pt">Valores por entrega. Escopo final (quantidade de peças, direito de uso, exclusividade e prazo) confirmado antes de começar.</span><span class="en">Rates are per deliverable. Final scope (number of pieces, usage rights, exclusivity, timeline) confirmed before kickoff.</span></p>
+</div></section>
+
+<!-- QUEM SOU EU -->
+<section id="sobre"><div class="wrap about">
+  <figure class="about-photo rv"><img src="img/terno.jpg" alt="Theodoro da Rosa" loading="lazy" style="object-position:50% 20%"></figure>
+  <div>
+    <div class="seclabel rv"><span class="pt">Quem sou eu</span><span class="en">About me</span></div>
+    <h2 class="rv"><span class="pt">Minha especialidade é <span class="acc">distribuição.</span></span><span class="en">My specialty is <span class="acc">distribution.</span></span></h2>
+    <p class="sub rv"><span class="pt">Sou o Theo. Crio conteúdo sobre IA, mas o que eu faço de melhor é colocar uma mensagem na frente de muita gente. Testo, reedito e publico em escala até achar a versão que estoura.</span><span class="en">I'm Theo. I create AI content, but what I do best is getting a message in front of a lot of people. I test, re-edit and publish at scale until I find the version that breaks out.</span></p>
+    <div class="pillars st">
+      <div class="card"><div class="k"><span class="pt">Rede de distribuição</span><span class="en">Distribution network</span></div><p><span class="pt">Sei montar uma rede de distribuição forte no Brasil: vários perfis e formatos levando a mesma mensagem mais longe.</span><span class="en">I know how to build a strong distribution network in Brazil: multiple profiles and formats pushing the same message further.</span></p></div>
+      <div class="card"><div class="k"><span class="pt">Bem relacionado no nicho</span><span class="en">Well connected in the niche</span></div><p><span class="pt">Conheço quem cria e quem decide no nicho de IA e tecnologia no Brasil.</span><span class="en">I know the creators and decision-makers in Brazil's AI and tech niche.</span></p></div>
+      <div class="card"><div class="k"><span class="pt">Agências de creators</span><span class="en">Creator agencies</span></div><p><span class="pt">Tenho acesso a muitas agências de creators. Se a sua campanha precisar ir além do meu perfil, eu monto o time.</span><span class="en">I have access to many creator agencies. If your campaign needs to go beyond my profile, I put the team together.</span></p></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section class="cta" id="contato"><div class="wrap">
+  <h2 class="rv"><span class="pt">Bora construir<br>algo <span class="acc">juntos?</span></span><span class="en">Let's build<br>something <span class="acc">together.</span></span></h2>
+  <a class="btn rv" href="mailto:contatotheodorodarosa@gmail.com?subject=Parceria%20%40theodacoda"><span class="pt">Fechar parceria</span><span class="en">Start a partnership</span> →</a>
+  <div class="ways rv"><a href="mailto:contatotheodorodarosa@gmail.com">contatotheodorodarosa@gmail.com</a><a href="https://www.instagram.com/theodacoda/" target="_blank" rel="noopener">@theodacoda</a><a href="https://www.youtube.com/@theodorodarosa" target="_blank" rel="noopener">YouTube @theodorodarosa</a></div>
+</div></section>
+
+<footer><div class="wrap"><span>Theodoro da Rosa</span><span>Media Kit 2026</span></div></footer>
+
+<script>
+/* ===== Dados de público: preencher quando chegarem os prints (vazio = bloco escondido) ===== */
+const AUDIENCE = {
+  age:       [], // ex.: [["18–24",15.3],["25–34",36.0],...]
+  countries: [["Brasil","Brazil",91.0],["Portugal","Portugal",2.6],["Estados Unidos","United States",2.0],["Angola","Angola",1.4],["Índia","India",0.5]], // fonte: Theo, Insights (Brasil = jul/2026)
+  cities:    []  // ex.: [["São Paulo",8.1],...]
+};
+
+/* idioma */
+function setLang(l){
+  document.body.className=l; document.documentElement.lang = l==='en'?'en':'pt-BR';
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.l===l));
+  try{localStorage.setItem('mk-lang',l)}catch(e){}
+  fmtAll();
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+
+/* formatação dos números (PT × EN) */
+function fmt(n,f,lang){
+  const pt=lang!=='en';
+  if(f==='M') return (pt?(n/1e6).toFixed(1).replace('.',',')+' mi':(n/1e6).toFixed(1)+'M');
+  if(f==='K') return pt?Math.round(n/1e3)+' mil':Math.round(n/1e3)+'K';
+  if(f==='pct') return pt?n.toFixed(1).replace('.',',')+'%':n.toFixed(1)+'%';
+  return Math.round(n).toLocaleString(pt?'pt-BR':'en-US');
+}
+const lang=()=>document.body.className==='en'?'en':'pt';
+function fmtAll(){document.querySelectorAll('[data-n]').forEach(el=>{ if(el.dataset.done) el.textContent=fmt(+el.dataset.n,el.dataset.f,lang()); })}
+
+/* contagem dos números */
+function countUp(el){
+  const target=+el.dataset.n, f=el.dataset.f, t0=performance.now(), dur=1400;
+  const step=now=>{const p=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-p,3);
+    el.textContent=fmt(target*e,f,lang()); if(p<1) requestAnimationFrame(step); else {el.dataset.done=1; el.textContent=fmt(target,f,lang());}};
+  requestAnimationFrame(step);
+}
+
+/* barras de público */
+function rows(id,data,isCountry){
+  const box=document.getElementById(id); if(!data.length) return;
+  box.hidden=false; const max=Math.max(...data.map(d=>d[d.length-1]));
+  box.querySelector('.rows').innerHTML=data.map(d=>{
+    const v=d[d.length-1]; const label=isCountry?`<span class="pt">${d[0]}</span><span class="en">${d[1]}</span>`:d[0];
+    return `<div class="row"><span>${label}</span><div class="t"><i data-w="${v/max*100}"></i></div><em>${String(v).replace('.',lang()==='en'?'.':',')}%</em></div>`}).join('');
+}
+rows('aud-age',AUDIENCE.age); rows('aud-countries',AUDIENCE.countries,true); rows('aud-cities',AUDIENCE.cities);
+
+/* entrada ao rolar */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return; const el=e.target; el.classList.add('in');
+  el.querySelectorAll('[data-n]').forEach(n=>{ if(!n.dataset.done){ reduce?(n.dataset.done=1,n.textContent=fmt(+n.dataset.n,n.dataset.f,lang())):countUp(n);} });
+  el.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');
+  io.unobserve(el);
+}),{threshold:.18});
+document.querySelectorAll('.rv,.st,.hero-photo,.card,.case,.kpis').forEach(el=>io.observe(el));
+
+/* campo de pontos (DotField) */
+(function(){
+  const c=document.getElementById('dots'); if(!c) return; const x=c.getContext('2d');
+  const rm=matchMedia('(prefers-reduced-motion: reduce)').matches; let w,h,dpr,mx=-999,my=-999;
+  function size(){dpr=Math.min(2,devicePixelRatio||1); w=c.clientWidth; h=c.clientHeight; c.width=w*dpr; c.height=h*dpr; x.setTransform(dpr,0,0,dpr,0,0);}
+  size(); addEventListener('resize',size);
+  c.parentElement.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(); mx=e.clientX-r.left; my=e.clientY-r.top;});
+  c.parentElement.addEventListener('pointerleave',()=>{mx=my=-999});
+  function draw(t){
+    const col=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#72A3FE';
+    x.clearRect(0,0,w,h); const g=26;
+    for(let i=g/2;i<w;i+=g) for(let j=g/2;j<h;j+=g){
+      const wave=rm?0:Math.sin(i*.012+t*.0008)*Math.cos(j*.014+t*.0006);
+      const d=Math.hypot(i-mx,j-my), near=Math.max(0,1-d/160);
+      x.globalAlpha=.10+.12*(wave+1)/2+.6*near; x.fillStyle=col;
+      const r=1+1.6*near; x.beginPath(); x.arc(i,j,r,0,6.283); x.fill();
+    }
+    if(!rm) requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+try{const s=localStorage.getItem('mk-lang'); if(s) setLang(s);}catch(e){}
+/* tema: claro padrão, escuro opcional (chave coda-tema) */
+const root=document.documentElement;
+try{ if(localStorage.getItem('coda-tema')==='claro') root.dataset.theme='light'; }catch(e){}
+document.getElementById('theme').onclick=()=>{const l=root.dataset.theme==='light'; if(l) delete root.dataset.theme; else root.dataset.theme='light'; try{localStorage.setItem('coda-tema',l?'escuro':'claro')}catch(e){} };
+/* menu some ao descer e volta ao subir */
+let lastY=0; const navEl=document.querySelector('nav');
+addEventListener('scroll',()=>{const y=scrollY; navEl.style.transform=(y>lastY&&y>120)?'translateY(-100%)':'none'; lastY=y;},{passive:true});
+if(new URLSearchParams(location.search).get('lang')==='en') setLang('en');
+</script>
+</body>
+</html>
